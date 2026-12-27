@@ -1,6 +1,6 @@
 """Step 4 of 4: solutions to 3-exercises.md.
 
-Try the exercises first. Run with: python 4-solutions.py
+Try the exercises first. Run with: uv run python 4-solutions.py
 """
 
 from dataclasses import FrozenInstanceError, dataclass

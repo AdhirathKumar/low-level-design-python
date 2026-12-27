@@ -1,6 +1,6 @@
 """Encapsulation in Python.
 
-Step 2 of 4. Run with: python 2-example.py
+Step 2 of 4. Run with: uv run python 2-example.py
 Notes: 1-notes.md · Next: 3-exercises.md
 
 Each demo matches a step in the notes. Try changing things to see what breaks.

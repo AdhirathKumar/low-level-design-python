@@ -1,6 +1,6 @@
 # Low Level Design in Python
 
-My notes and runnable Python examples from working through a 10-week Low Level Design (LLD) roadmap: OOP fundamentals, design patterns, supporting data structures, and classic LLD interview problems.
+Everything needed to prepare for Low Level Design (LLD) interviews in Python: 58 topics covering OOP fundamentals, all 23 classic design patterns, supporting data structures, and 23 interview problems. Every topic has notes, a runnable example, four exercises and solutions.
 
 ## Start here
 
@@ -8,7 +8,7 @@ My notes and runnable Python examples from working through a 10-week Low Level D
 |------|------------|
 | [00-Intro-to-LLD.md](00-Intro-to-LLD.md) | What LLD is, why interviewers ask it, and how machine coding rounds differ |
 | [00-Roadmap.md](00-Roadmap.md) | The general roadmap: phases, weeks and all 58 topics |
-| [00-Roadmap-Python.md](00-Roadmap-Python.md) | The same roadmap with Python idioms and FastAPI connections for each topic. **Progress is tracked here.** |
+| [00-Roadmap-Python.md](00-Roadmap-Python.md) | The same roadmap with Python idioms and FastAPI connections, and a link to every topic. **Progress is tracked here.** |
 
 ## How to use this repo
 
@@ -23,7 +23,7 @@ Everyone is welcome to learn from it. Every topic has its own folder, and the fi
 
 ## Structure
 
-Each phase gets its own folder once I start it, and each topic gets a numbered folder inside it:
+Each phase has its own folder with an index, and each topic has a numbered folder inside it:
 
 ```
 01-OOP-Fundamentals/
@@ -37,14 +37,16 @@ Each phase gets its own folder once I start it, and each topic gets a numbered f
     ...
 ```
 
-A topic is ticked off in the roadmap only after all four exercises are done without looking at the solutions.
+| Phase | Topics | Time |
+|-------|--------|------|
+| [1 — OOP Fundamentals](01-OOP-Fundamentals/) | 6 | 1 week |
+| [2 — Design Patterns](02-Design-Patterns/) | 23 | 3 weeks |
+| [3 — Supporting Data Structures](03-Supporting-Data-Structures/) | 6 | 1 week |
+| [4 — LLD Problems](04-LLD-Problems/) | 23 | 5 weeks |
 
-| Phase | Folder | Status |
-|-------|--------|--------|
-| 1 — OOP Fundamentals | [01-OOP-Fundamentals](01-OOP-Fundamentals/) | In progress |
-| 2 — Design Patterns | — | Not started |
-| 3 — Supporting Data Structures | — | Not started |
-| 4 — LLD Problems | — | Not started |
+**Short on time?** Do Phase 1, then the topics marked ⭐⭐ in the roadmap, and Mutex / Locks from Phase 3.
+
+A topic is ticked off in the roadmap only after all four exercises are done without looking at the solutions.
 
 ## Running the examples
 
